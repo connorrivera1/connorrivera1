@@ -1,6 +1,6 @@
 # Hi, I'm Connor
 
-I'm a programmer at Lee Spring in Brooklyn, where I build internal tools and AI automation. The project that got me that job started as a prototype I built on my own: an AI system that reads incoming customer email, figures out what it is, and matches it to the right account. It started at about 52% accuracy. I kept reworking it until it hit 96%, and the company is now building it into a real system.
+I'm a programmer at Lee Spring in Brooklyn, where I build internal tools and AI automation. The project that got me that job started as a prototype I built on my own: an AI system that reads incoming customer email, figures out what it is, and matches it to the right account. It started at about 52% accuracy. I kept reworking it until it hit 96%, and I am now building the broader production version of it in the programming role it got me.
 
 I build by designing the thing and directing AI agents to write the code, then testing it and answering for what ships. That's how everything below got made.
 
